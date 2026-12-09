@@ -146,5 +146,9 @@
   {
     "version": "pr-84",
     "url": "https://eclipse-score.github.io/infrastructure/pr-84/"
+  },
+  {
+    "version": "pr-90",
+    "url": "https://eclipse-score.github.io/infrastructure/pr-90/"
   }
 ]
