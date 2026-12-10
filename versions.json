@@ -1,7 +1,8 @@
 [
   {
     "version": "main",
-    "url": "https://eclipse-score.github.io/infrastructure/main/"
+    "url": "https://eclipse-score.github.io/infrastructure/main/",
+    "name": "main (32d537a)"
   },
   {
     "version": "dev",
