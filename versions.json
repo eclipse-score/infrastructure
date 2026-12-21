@@ -164,5 +164,10 @@
     "version": "pr-93",
     "url": "https://eclipse-score.github.io/infrastructure/pr-93/",
     "name": "pr-93 (c9a9097)"
+  },
+  {
+    "version": "pr-94",
+    "url": "https://eclipse-score.github.io/infrastructure/pr-94/",
+    "name": "pr-94 (d11b64a)"
   }
 ]
